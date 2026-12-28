@@ -7,7 +7,7 @@ pypdf==6.13.2
 langchain-text-splitters==1.1.2
 langchain-community==0.4.2
 
-
+langchain-huggingface
 langgraph
 
 langchain-groq
