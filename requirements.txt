@@ -9,7 +9,7 @@ langchain-community==0.4.2
 
 langchain-huggingface
 langgraph
-
+sentence-transformers
 langchain-groq
 python-dotenv
 pydantic==2.10.4
